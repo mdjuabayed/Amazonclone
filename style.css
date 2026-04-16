@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    color: white;
+    box-sizing: border-box;
+}
+
+.navbar{
+    background-color: #0F1111;
+    height: 70px;
+    display: flex;
+    padding: 4px;
+    justify-content: space-evenly;
+}
+
+.nav-box{
+    height: 60px;
+    width: 114px;
+}
+
+.nav-logo{
+    height: 60px;
+    width: 114px;
+    background-image: url("amalogo.webp");
+    background-size: cover;
+}
+
+.nav-box:hover{
+    border: 1px solid white;
+}
+
+
+.address{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+#deliver{
+    color: #CCCCCC;
+    font-size: 12px;
+    width: 100%;
+    padding-left: 22px;
+}
+
+#bangladesh{
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 14px;
+    width: 100%;
+}
+
+.nav-search{
+    padding: 10px;
+    width: 700px;
+    display: flex;
+}
+
+#nav-sel{
+    background-color: #e6e6e6;
+    width: 60px;
+    color: #0f1111;
+    border: none;
+    text-align: center;
+    border-radius: 4px 0px 0px 4px;
+}
+
+
+
+#search{
+    outline: none;
+    flex: 1;
+    border: none;
+    padding-left: 6px;
+    color: #0F1111;
+}
+
+#sh-button{
+    background-color: #febd69;
+    width: 50px;
+    border: none;
+    border-radius:0 4px 4px 0;
+}
+
+.flaglang{
+    width: 70px;
+    padding-top: 30px;
+}
+
+.langcon{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#usflag{
+    display: inline-block;
+    width: 20px;
+    height: 15px;
+    background-image: url("flag.jpg");
+    background-size: cover;
+}
+
+#EN{
+    font-weight: bold;
+    font-size: medium;
+}
+
+#langop{
+    background-color: #0F1111;
+    border: none;
+    color: rgb(193, 190, 190);
+    width: 15px;    
+}
+
+.signin{
+    width: 138px;
+    padding-top: 20px;
+}
+
+.box-text1 {
+    font-size: small;
+}
+
+.box-text2{
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#navaccount{
+    font-weight: 600;
+}
+
+#account-op{
+    background-color: #0F1111;
+    border: none;
+}
+
+.Order{
+    width: 70px;
+    padding-top: 20px;
+}
+
+.cart{
+    padding-top: 30px;
+}
+
+.nav2-container{
+    padding-right: 600px;
+    background-color: #0F1111;
+    opacity: 0.8;
+}
+
+.navbar2{
+    height: 35px;
+    background-color: #0F1111;
+    opacity: 0.8;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.nav2-box{
+    display: flex;
+    height: 30px;
+    align-items: center;
+}
+
+.nav2-box:hover{
+    border: 1px solid white;
+}
+
+#dropicon{
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.hero-photo{
+    height: 500px;
+    background-image: url("hero.jpg");
+    background-size: cover;
+}
+
+.hero-item{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    padding: 20px;
+    background-color: #CCCCCC;
+}
+
+.item{
+    height: 425px;
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.text-content{
+    color: black;
+    font-size: 22px;
+}
+
+.text-content2{
+    color: rgb(100, 100, 184);
+    font-size: small;
+    text-decoration: none;
+}
+
+.text-content2:hover{
+    color: rgb(45, 45, 215);
+}
+
+.item-1-photo{
+    height: 300px;
+    background-image: url("pc.jpg");
+    background-size: cover;
+}
+
+.card-contents{
+    display: grid;
+    grid-template-columns: repeat(2,140px);
+    row-gap: 25px;
+    column-gap: 22px;
+    height: 300px; 
+}
+
+.card-content{
+    width: 150px;
+    height: 120px;
+}
+
+.card-content img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+.text-content3{
+    color: #0F1111;
+    font-size: 12px;
+}
+
