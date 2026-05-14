@@ -2,5 +2,5 @@
 <br>
 Not completed yet
 <br>
-But i will soon complete it 
+But I will soon complete it 
 
